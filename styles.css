@@ -6,27 +6,15 @@
     box-sizing: border-box;
 }
 
+html { background: #d6e6f5; }
+
 body {
     font-family: 'Nunito', sans-serif;
     min-height: 100vh;
     padding: 40px 16px 60px;
     display: flex;
     justify-content: center;
-    background: linear-gradient(135deg,
-        #ffe28f 0%,
-        #ffecb3 14%,
-        #c8f0d8 36%,
-        #c5e3f7 58%,
-        #e8d5f5 79%,
-        #ffd6e0 100%);
-    background-size: 400% 400%;
-    animation: gradientShift 12s ease infinite;
-}
-
-@keyframes gradientShift {
-    0%   { background-position: 0% 50%; }
-    50%  { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
+    background: linear-gradient(160deg, #e3eefa 0%, #d6e6f5 50%, #c9dcf0 100%);
 }
 
 .container {
@@ -52,7 +40,7 @@ body {
 }
 
 h1 {
-    color: #5a3e6b;
+    color: #4a080a;
     font-size: 1.25rem;
     font-weight: 800;
     margin-bottom: 5px;
@@ -69,7 +57,7 @@ h1 {
 }
 
 .bio {
-    color: #7a6080;
+    color: #4a080a;
     font-size: 0.88rem;
     margin-bottom: 22px;
     text-align: center;
@@ -80,7 +68,7 @@ h1 {
 .bio-sub {
     font-size: 0.8rem;
     font-weight: 700;
-    color: #9b6bb5;
+    color: #c41e2a;
 }
 
 /* Social icon row */
@@ -116,7 +104,7 @@ h1 {
 }
 
 .social-icon span {
-    color: #7a6080;
+    color: #4a080a;
     font-size: 0.68rem;
     font-weight: 700;
     text-align: center;
@@ -143,14 +131,14 @@ h1 {
 .email-icon svg {
     width: 26px;
     height: 26px;
-    stroke: #9b6bb5;
+    stroke: #c41e2a;
 }
 
 /* Divider */
 .divider {
     width: 80%;
     height: 1.5px;
-    background: linear-gradient(to right, transparent, rgba(180,140,210,0.4), transparent);
+    background: linear-gradient(to right, transparent, rgba(196,30,42,0.45), transparent);
     margin-bottom: 20px;
 }
 
@@ -167,9 +155,9 @@ h1 {
     padding: 15px 20px;
     margin-bottom: 12px;
     text-decoration: none;
-    color: #5a3e6b;
+    color: #4a080a;
     transition: all 0.2s ease;
-    box-shadow: 0 4px 16px rgba(180, 140, 210, 0.15),
+    box-shadow: 0 4px 16px rgba(74, 8, 10, 0.12),
                 inset 0 1px 0 rgba(255,255,255,0.6);
     position: relative;
     overflow: hidden;
@@ -188,7 +176,7 @@ h1 {
 .tile:hover {
     background: rgba(255, 255, 255, 0.5);
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(180, 140, 210, 0.25),
+    box-shadow: 0 8px 24px rgba(74, 8, 10, 0.2),
                 inset 0 1px 0 rgba(255,255,255,0.7);
 }
 
@@ -209,7 +197,7 @@ h1 {
 .icon svg {
     width: 26px;
     height: 26px;
-    stroke: #9b6bb5;
+    stroke: #c41e2a;
 }
 
 .tile p {
@@ -217,12 +205,12 @@ h1 {
     font-weight: 700;
     flex: 1;
     text-align: center;
-    color: #5a3e6b;
+    color: #4a080a;
 }
 
 /* Grid heading */
 .grid-heading {
-    color: #7a6080;
+    color: #4a080a;
     font-size: 0.82rem;
     font-weight: 800;
     letter-spacing: 1.5px;
@@ -245,13 +233,13 @@ h1 {
     border-radius: 16px;
     text-decoration: none;
     border: 2px solid rgba(255, 255, 255, 0.85);
-    box-shadow: 0 4px 16px rgba(180, 140, 210, 0.18);
+    box-shadow: 0 4px 16px rgba(74, 8, 10, 0.14);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .deal-card:hover {
     transform: translateY(-3px) rotate(-0.5deg);
-    box-shadow: 0 10px 26px rgba(180, 140, 210, 0.3);
+    box-shadow: 0 10px 26px rgba(74, 8, 10, 0.24);
 }
 
 .deal-card:active {
@@ -281,12 +269,6 @@ h1 {
     filter: drop-shadow(0 2px 6px rgba(0,0,0,0.12));
 }
 
-.cover-currentbody { background: linear-gradient(160deg, #ffd6e0, #e8d5f5); }
-.cover-barefoot    { background: linear-gradient(160deg, #c8f0d8, #c5e3f7); }
-.cover-perk        { background: linear-gradient(160deg, #e8d5f5, #ffd6e0); }
-.cover-tabletalks  { background: linear-gradient(160deg, #ffecb3, #ffd6e0); }
-.cover-saffron     { background: linear-gradient(160deg, #ffecb3, #c8f0d8); }
-.cover-rugbytots   { background: linear-gradient(160deg, #c5e3f7, #c8f0d8); }
 
 
 /* Cute sticker badge */
@@ -299,7 +281,7 @@ h1 {
     font-size: 0.6rem;
     font-weight: 800;
     letter-spacing: 0.5px;
-    color: #5a3e6b;
+    color: #c41e2a;
     border: 2.5px solid #ffffff;
     box-shadow: 0 3px 8px rgba(0,0,0,0.16);
     transform: translateX(-50%);
@@ -320,7 +302,7 @@ h1 {
     right: 0;
     bottom: 0;
     padding: 22px 8px 8px;
-    background: linear-gradient(to top, rgba(90, 62, 107, 0.55), transparent);
+    background: linear-gradient(to top, rgba(74, 8, 10, 0.62), transparent);
     text-align: center;
     border-radius: 0 0 14px 14px;
 }
